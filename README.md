@@ -1,4 +1,5 @@
 **Credit Card Fraud Detection**
+
 Description-
 This project develops a machine learning model to detect fraudulent credit card transactions. The primary goal is to build a robust system that can accurately identify fraudulent activity with high precision and recall, helping financial institutions prevent financial losses and protect customers.
 
